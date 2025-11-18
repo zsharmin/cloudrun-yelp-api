@@ -3,8 +3,8 @@ import requests
 
 app = Flask(__name__)
 
-YELP_API_KEY = "4GeLb3XrWYSp3KnoXVc-mx8-5-ZKzW9FmNDrW-HzcBatARfPsOzLuxBVFlqVWNlXDIhbgXu1XhyYjGHAM8FqQ5b4PyFZzB61XSJ6-xFbCsMUfS8Fq84bgfdpQioZaHYx"
-
+import os
+YELP_API_KEY = os.getenv("YELP_API_KEY")
 
 @app.route('/hot')
 def hot():
